@@ -1,0 +1,33 @@
+{
+  "name": "kalp-studio",
+  "version": "1.0.0",
+  "description": "2-of-3 Multi-Sig Wallet",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "lint": "solhint \"contracts/**/*.sol\"",
+    "lint:fix": "solhint \"contracts/**/*.sol\" --fix",
+    "node": "hardhat node",
+    "deploy:local": "hardhat ignition deploy ignition/modules/MultiSigWallet.js --network localhost --parameters ignition/parameters/local.json",
+    "deploy:sepolia": "hardhat ignition deploy ignition/modules/MultiSigWallet.js --network sepolia --parameters ignition/parameters/sepolia.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abhishekgarg24/Kalp-Studio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Abhishekgarg24/Kalp-Studio/issues"
+  },
+  "homepage": "https://github.com/Abhishekgarg24/Kalp-Studio#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "hardhat": "^2.26.3",
+    "solhint": "^6.2.1",
+    "solidity-coverage": "^0.8.17"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+ignition/deployments/
+
+coverage/
+coverage.json
+
+.env
+.env.local
+.env.production
+
+hardhat-debug.log

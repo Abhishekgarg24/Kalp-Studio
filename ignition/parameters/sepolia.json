@@ -1,0 +1,7 @@
+{
+  "MultiSigWalletModule": {
+    "owner1": "0xYOUR_OWNER1_ADDRESS",
+    "owner2": "0xYOUR_OWNER2_ADDRESS",
+    "owner3": "0xYOUR_OWNER3_ADDRESS"
+  }
+}

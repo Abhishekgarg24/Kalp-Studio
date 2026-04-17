@@ -1,0 +1,18 @@
+{
+  "extends": "solhint:recommended",
+  "rules": {
+    "compiler-version": ["error", "^0.8.28"],
+    "func-visibility": ["warn", { "ignoreConstructors": true }],
+    "no-empty-blocks": "off",
+    "reason-string": "off",
+    "max-line-length": ["warn", 120],
+    "no-unused-vars": "error",
+    "no-global-import": "error",
+    "explicit-types": ["warn", "explicit"],
+    "ordering": "warn",
+    "use-natspec": "off",
+    "gas-struct-packing": "off",
+    "gas-strict-inequalities": "off",
+    "gas-increment-by-one": "off"
+  }
+}
